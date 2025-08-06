@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-See the [dependencies section of our main runbook](https://github.com/bitdriftlabs/capture-sdk/wiki/1.-Runbook) for instructions on installing the pre-requisites.
+See the [dependencies section of our main runbook](https://github.com/bitdriftlabs/capture-sdk/wiki/Building-Requirements) for instructions on installing the pre-requisites.
 
 ## iOS
 
