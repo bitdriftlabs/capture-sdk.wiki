@@ -6,3 +6,5 @@ Welcome to the capture-sdk wiki!
 - [[Using Maven Local for Testing]]
 
 [[Releasing]] 
+
+[[Session Replay]]
