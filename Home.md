@@ -1,6 +1,6 @@
 Welcome to the capture-sdk wiki!
 
-[[Runbook]]
+[[Building Requirements]]
 
 [[Local Dev Setup]]
 - [[Using Maven Local for Testing]]
