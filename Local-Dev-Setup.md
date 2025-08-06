@@ -1,5 +1,3 @@
-# Local Dev Setup
-
 ## Pre-requisites
 
 See the [dependencies section of our main README](/README.md#dependencies) for instructions on installing the pre-requisites.
