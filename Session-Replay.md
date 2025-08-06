@@ -1,5 +1,3 @@
-# Session Replay
-
 Session replay is a system that allows an app to send screen elements from the Loop SDKs in a compact binary form. It works by traversing the view hierarchy and sending the absolute position / size of every element. There are a few heuristics in place to pick the right views and position them correctly. This logic is described in the next section.
 
 ## Heuristics on the client
