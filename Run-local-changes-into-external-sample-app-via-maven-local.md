@@ -1,7 +1,5 @@
 
-1. Under `/capture-sdk/platform/jvm/capture/build.gradle.kts` add version as shown below, so that you can easily identify it later:
-
-**WARNING:** Do not commit these version changes to main
+1. Under `/capture-sdk/platform/jvm/capture/build.gradle.kts` add version as shown below, so that you can easily identify it later (**_WARNING: Do not commit these version changes**)
 
 ```
 group = "io.bitdrift"
@@ -9,7 +7,7 @@ group = "io.bitdrift"
 version = "-LOCAL-SNAPSHOT" // --> Add this line
 ```
 
-2. Navigate to `capture-sdk/platform/jvm` and run `./gradlew clean publishToMavenLocal`. This will create the dependencies under ~/.m2/repository/io/bitdrift/capture/-LOCAL-SNAPSHOT
+2. Navigate to `capture-sdk/platform/jvm` and run `./gradlew clean publishToMavenLocal`. This will create the dependencies under `~/.m2/repository/io/bitdrift/capture/-LOCAL-SNAPSHOT`
 
 3. Go to your integration project build.gradle and include `mavenLocal()`:
 
