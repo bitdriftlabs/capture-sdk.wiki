@@ -1,5 +1,3 @@
-## Building Requirements
-
 ### Dependencies
 
 #### Rust
