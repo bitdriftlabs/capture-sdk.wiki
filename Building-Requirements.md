@@ -29,7 +29,7 @@ correct Android dependencies are installed.
 
 The easiest way to test the library is by running the example apps on each platform (iOS / Android).
 
-See [local setup](https://github.com/bitdriftlabs/capture-sdk/wiki/2.-Local-Dev-Setup) for more details on how to setup your environment.
+See [local setup](https://github.com/bitdriftlabs/capture-sdk/wiki/Local-Dev-Setup) for more details on how to setup your environment.
 
 #### iOS
 
@@ -39,13 +39,13 @@ To run the iOS example app:
 ./bazelw run --ios_multi_cpus=x86_64 :ios_app
 ```
 
-For more details on how to setup and run the example app using Xcode refer to [local setup](https://github.com/bitdriftlabs/capture-sdk/wiki/2.-Local-Dev-Setup)
+For more details on how to setup and run the example app using Xcode refer to [local setup](https://github.com/bitdriftlabs/capture-sdk/wiki/Local-Dev-Setup)
 
 #### Android
 
 We have two example apps on Android, one built with bazel and one built wih gradle so both build frameworks can be tested.
 
-For more details on how to setup and run the example apps using Android Studio refer to [local setup](https://github.com/bitdriftlabs/capture-sdk/wiki/2.-Local-Dev-Setup).
+For more details on how to setup and run the example apps using Android Studio refer to [local setup](https://github.com/bitdriftlabs/capture-sdk/wiki/Local-Dev-Setup).
 
 ### Tests
 
