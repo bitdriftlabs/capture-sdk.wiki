@@ -1,7 +1,7 @@
 ### Documentation
 
 - [Runbook](Runbook)
-- [Setup](Setup)
+- [Local Dev Setup]
 - [Usage](Usage)
 - [Advanced Topics](Advanced-Topics)
 - [FAQ](FAQ)
