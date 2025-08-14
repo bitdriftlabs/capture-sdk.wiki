@@ -24,9 +24,9 @@ In Android there are 2 test apps
   - An example build is here: https://github.com/bitdriftlabs/capture-sdk/actions/runs/11745426872 (scroll to `Artifacts` section the bottom)
 - **Unzip** the apk `unzip path/to/Android Example Apps.zip`
 - **Install** the apk. Connect a USB cable, unlock your device, and run `adb install -r path/to/app.apk` (The `-r` will update the app if it's already installed.)
-### Run the test app
+### Run / debug the test app
 - **Run GradleTestApp.** Search your device for an app called "Gradle Test App".
-- **Verify the app.** Using logcat you can do some basic verification and troubleshooting using the `debug` apk
+- **Debug the app.** Using logcat you can do some basic verification and troubleshooting using the `debug` apk
   - Obtain the `<appId>` by running `adb shell dumpsys package io.bitdrift.gradletestapp | grep appId`
   - Stream the app logs by using the app Id obtained above running `adb logcat --uid=<appId>`
   - Additionally we support changing the verbosity level of the rust logger e.g. for `debug` run `adb shell setprop debug.bitdrift.internal_log_level debug` (needs and app restart to be applied)
