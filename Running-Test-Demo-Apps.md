@@ -7,8 +7,8 @@ Every time [the release job](https://github.com/bitdriftlabs/capture-sdk/actions
 
 # Android
 In Android there are 2 test apps
-- `GradleTestApp` is built using **[gradle](https://developer.android.com/build)** and lives in https://github.com/bitdriftlabs/loop-sdk/tree/main/platform/jvm/gradle-test-app
-- `HelloWorldApp` is built using **[bazel](https://bazel.build/docs/bazel-and-android)** and lives in https://github.com/bitdriftlabs/loop-sdk/tree/main/examples/android 
+- `GradleTestApp` is built using **[gradle](https://developer.android.com/build)** and lives in https://github.com/bitdriftlabs/capture-sdk/tree/main/platform/jvm/gradle-test-app
+- `HelloWorldApp` is built using **[bazel](https://bazel.build/docs/bazel-and-android)** and lives in https://github.com/bitdriftlabs/capture-sdk/tree/main/examples/android 
 ## Prerequisites
 - **Have adb ([Android Debug Bridge](https://developer.android.com/tools/adb)) installed.** This is included as part of the [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools). 
   - You can install it using homebrew `brew install android-platform-tools`
@@ -19,9 +19,9 @@ In Android there are 2 test apps
 ## GradleTestApp
 
 ### Install the test app
-- **Download** the desired zipped apk (Android Package) artifact from any of the [release](https://github.com/bitdriftlabs/loop-sdk/actions/workflows/release.yaml) builds. Example apps are automatically built for every release of the SDK.
-  - Alternatively you can run the [workflow](https://github.com/bitdriftlabs/loop-sdk/actions/workflows/example_apps_android.yaml) manually if you want to create an updated version using latest `main` or any other branch.
-  - An example build is here: https://github.com/bitdriftlabs/loop-sdk/actions/runs/8297710588 (scroll to `Artifacts` section the bottom)
+- **Download** the desired zipped apk (Android Package) artifact from any of the [release](https://github.com/bitdriftlabs/capture-sdk/actions/workflows/release.yaml) builds. Example apps are automatically built for every release of the SDK.
+  - Alternatively you can run the [workflow](https://github.com/bitdriftlabs/capture-sdk/actions/workflows/example_apps_android.yaml) manually if you want to create an updated version using latest `main` or any other branch.
+  - An example build is here: https://github.com/bitdriftlabs/capture-sdk/actions/runs/8297710588 (scroll to `Artifacts` section the bottom)
 - **Unzip** the apk `unzip path/to/Android Example Apps.zip`
 - **Install** the apk. Connect a USB cable, unlock your device, and run `adb install -r path/to/app.apk` (The `-r` will update the app if it's already installed.)
 ### Run the test app
