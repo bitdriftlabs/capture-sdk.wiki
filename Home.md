@@ -7,4 +7,6 @@ Welcome to the capture-sdk wiki!
 
 [[Releasing]] 
 
+[[Running-Test-Demo-Apps]]
+
 [[Session Replay]]
