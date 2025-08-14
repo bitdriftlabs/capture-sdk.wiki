@@ -21,7 +21,7 @@ In Android there are 2 test apps
 ### Install the test app
 - **Download** the desired zipped apk (Android Package) artifact from any of the release builds. Example apps are automatically built for every release of the SDK.
   - Alternatively you can run the [workflow](https://github.com/bitdriftlabs/capture-sdk/actions/workflows/example_apps_android.yaml) manually if you want to create an updated version using latest `main` or any other branch.
-  - An example build is here: https://github.com/bitdriftlabs/capture-sdk/actions/runs/11745426872 (scroll to `Artifacts` section the bottom)
+  - An example build is here: https://github.com/bitdriftlabs/capture-sdk/actions/runs/16969975335 (scroll to `Artifacts` section the bottom)
 - **Unzip** the apk `unzip path/to/Android Example Apps.zip`
 - **Install** the apk. Connect a USB cable, unlock your device, and run `adb install -r path/to/app.apk` (The `-r` will update the app if it's already installed.)
 ### Run / debug the test app
