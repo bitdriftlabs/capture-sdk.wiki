@@ -16,11 +16,15 @@ ___NOTE: If you have build issues on the gradle test app after update, make sure
 2. Keep `main` branch selection, enter version that follows formatting rules from [Version Formatting](#version-formatting).
 3. The entire process should create both a release in github: https://github.com/bitdriftlabs/capture-sdk/releases as well as the s3 directories that power our docs ([android](https://docs.bitdrift.io/sdk/releases-android), [ios](https://docs.bitdrift.io/sdk/releases-ios))
 4. The CI job should open a PR named 'Update SDK version to x.y.z' ([example](https://github.com/bitdriftlabs/capture-sdk/pull/1637)) you need to approve and auto-merge it.
-5. At the end of the job another PR will be automatically opened in https://github.com/bitdriftlabs/capture-ios and  https://github.com/bitdriftlabs/capture-es (see [below](#capture-ios))
+5. At the end of the job another PR will be automatically opened in https://github.com/bitdriftlabs/capture-ios and  https://github.com/bitdriftlabs/capture-es (see for [ios](#capture-ios) and [react native](#capture-react-native))
 
 ### capture-ios
 1. When approving a release in capture-ios, watch for a [PR being created in capture-ios](https://github.com/bitdriftlabs/capture-ios/pulls) with the new version number and approve it. In order for it to be merged you'll have to manually close it and re-open it.
 2. Once the PR merges, follow [the `Release` workflow](https://github.com/bitdriftlabs/capture-ios/actions/workflows/release.yaml) and approve public releases as needed. Note that this step can take a long time to complete.
+
+### capture-react-native
+1. Approve and merge automatically the generated PR that contains the new capture-sdk version bump
+2. For now manually run the release job and increment the react native version accordingly (This will be automated shortly)
 
 ### bitdrift-docs
 This process is not automated yet so you'll need to manually open a PR in https://github.com/bitdriftlabs/bitdrift-docs for the public release notes.
