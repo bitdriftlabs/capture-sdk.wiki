@@ -30,6 +30,18 @@ build --ios_simulator_device="iPhone 15"
 build --ios_simulator_version=17.5
 ```
 
+### Running the tests
+
+To run the unit tests on the command-line, use:
+
+```
+./bazelw test //test/platform/swift/unit_integration/core:test --ios_simulator_device="iPhone 16"
+```
+
+where the simulator device is any of the sims installed via Xcode settings > Components
+
+To run the tests in Xcode, select "iOS Capture Unit Integration Tests" from the filter in the middle of the top bar and select Product > Test (Command + U) from the menu.
+
 ### Running example app
 
 To create Xcode project iOS Capture SDK:
