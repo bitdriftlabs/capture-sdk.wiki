@@ -23,7 +23,7 @@ Bazel can also get confused about the status of Xcode installation so if you run
 ./bazelw shutdown
 ```
 
-If you are using a different version of Xcode/simulator you may also need to adjust the following settings in .bazelrc to match your environment:
+If you are using a different version of Xcode/simulator you may also need to adjust the following settings while running the commands (or in `.bazelrc` configuration) to match your environment:
 
 ```
 ./bazelw build --ios_simulator_device="iPhone 15"
