@@ -33,19 +33,7 @@ See [local setup](https://github.com/bitdriftlabs/capture-sdk/wiki/Local-Dev-Set
 
 #### iOS
 
-To build or run the iOS example app:
-
-```bash
-# optionally pass --ios_multi_cpus=x86_64 
-
-# build
-./bazelw build --config ios-hello-world :ios_app
-
-# run
-./bazelw run --config ios-hello-world :ios_app
-```
-
-For more details on how to setup and run the example app using Xcode refer to [local setup](https://github.com/bitdriftlabs/capture-sdk/wiki/Local-Dev-Setup)
+To build or run the iOS example app and using Xcode refer to [local setup](https://github.com/bitdriftlabs/capture-sdk/wiki/Local-Dev-Setup)
 
 #### Android
 
