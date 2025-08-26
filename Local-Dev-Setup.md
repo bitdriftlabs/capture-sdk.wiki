@@ -26,8 +26,9 @@ Bazel can also get confused about the status of Xcode installation so if you run
 If you are using a different version of Xcode/simulator you may also need to adjust the following settings in .bazelrc to match your environment:
 
 ```
-build --ios_simulator_device="iPhone 15"
-build --ios_simulator_version=17.5
+./bazelw build --ios_simulator_device="iPhone 15"
+./bazelw build --ios_simulator_version=17.5
+./bazelw build --xcode_version=16.1
 ```
 
 ### Running the tests
