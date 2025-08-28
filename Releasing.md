@@ -23,8 +23,8 @@ ___NOTE: If you have build issues on the gradle test app after update, make sure
 2. Once the PR merges, follow [the `Release` workflow](https://github.com/bitdriftlabs/capture-ios/actions/workflows/release.yaml) and approve public releases as needed. Note that this step can take a long time to complete.
 
 ### capture-react-native
-1. Approve and merge automatically the generated PR that contains the new capture-sdk version bump
-2. For now manually run the release job and increment the react native version accordingly (This will be automated shortly)
+1. Approve and merge the automatically generated PR once CI passes. Will need capture-ios to complete. In order to trigger CI you'll need to close/reopen PR and approve it
+2. A new release job will automatically kick in to publish new release React Version
 
 ### bitdrift-docs
 This process is not automated yet so you'll need to manually open a PR in https://github.com/bitdriftlabs/bitdrift-docs for the public release notes.
