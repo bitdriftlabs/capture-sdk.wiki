@@ -21,14 +21,9 @@ ___NOTE: If you have build issues on the gradle test app after update, make sure
 1. Run `Release and Update SDK Version` workflow action: https://github.com/bitdriftlabs/capture-sdk/actions/workflows/update_sdk_version.yaml
 2. Keep `main` branch selection, enter version that follows formatting rules from [Version Formatting](#version-formatting).
 3. The entire process should create both a release in github: https://github.com/bitdriftlabs/capture-sdk/releases as well as the s3 directories that power our docs ([android](https://docs.bitdrift.io/sdk/releases-android), [ios](https://docs.bitdrift.io/sdk/releases-ios))
-4. The CI job should open a PR named 'Update SDK version to x.y.z' ([example](https://github.com/bitdriftlabs/capture-sdk/pull/1637)) you need to approve and auto-merge it.
-5. At the end of the job another PR will be automatically opened in https://github.com/bitdriftlabs/capture-ios and  https://github.com/bitdriftlabs/capture-es (see for [ios](#capture-ios) and [react native](#capture-react-native))
-
-## Android - Post release process verification
-
-1. For Android update latest version dependency on the [Gradle Integration example app](https://github.com/bitdriftlabs/capture-sdk/blob/f371d8a78fdde548a09f376f9809112b334cce0e/gradle/app/build.gradle#L63) 
-2. Run sample app and validate that workflow/timeline works as expected
-3. Verify fatal issue reporting by triggering artificial JVM crash/Native Crash/ANR
+4. Now that android artifacts are ready, make sure to validate again with latest version on the [Gradle Integration example app](https://github.com/bitdriftlabs/capture-sdk/blob/f371d8a78fdde548a09f376f9809112b334cce0e/gradle/app/build.gradle#L63) 
+5. The CI job should open a PR named 'Update SDK version to x.y.z' ([example](https://github.com/bitdriftlabs/capture-sdk/pull/1637)) you need to approve and auto-merge it.
+6. At the end of the job another PR will be automatically opened in https://github.com/bitdriftlabs/capture-ios and  https://github.com/bitdriftlabs/capture-es (see for [ios](#capture-ios) and [react native](#capture-react-native))
 
 ### capture-ios
 1. When approving a release in capture-ios, watch for a [PR being created in capture-ios](https://github.com/bitdriftlabs/capture-ios/pulls) with the new version number and approve it. In order for it to be merged you'll have to manually close it and re-open it.
