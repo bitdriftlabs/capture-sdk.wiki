@@ -97,9 +97,9 @@ Setup the environment, open Android Studio.
 
 2. Open Android Studio from terminal (e.g. open -a "Android Studio")
 
-Given that recent AS versions may cause an issue with the PATH, you may get an error **_like _Failed to run cargo --version. You probably don't have 'cargo' executable in PATH_**
+Given that recent AS versions may cause an issue with the PATH, you may get an error **_like _Failed to run cargo --version. You probably don't have 'cargo' executable in PATH_**.
 
-Alternatively you can also set your path via `launchctl setenv PATH "your_path_details"` as it persistent from restarts 
+Alternatively you can also set your path via `launchctl setenv PATH "your_path_details"` as it persistent from restarts.
 
 3. `Open...` and select folder `/capture-sdk/platform/jvm`. This should automatically kick off the Gradle sync process.
 
