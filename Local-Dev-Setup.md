@@ -95,7 +95,11 @@ Setup the environment, open Android Studio.
   cargo install cargo-ndk --version 3.4.0
   ```
 
-2. Select `Open...` and select folder `/capture-sdk/platform/jvm`. This should automatically kick off the Gradle sync process.
+2. Open Android Studio from terminal (e.g. open -a "Android Studio")
+
+Given that recent AS versions may cause an issue with the PATH and you may get and error like `Failed to run `cargo --version`. You probably don't have 'cargo' executable in PATH: `_**
+
+3. `Open...` and select folder `/capture-sdk/platform/jvm`. This should automatically kick off the Gradle sync process.
 
     - If you get an `NDK not installed` error:
 
@@ -105,7 +109,7 @@ Setup the environment, open Android Studio.
 
         ![](https://github.com/bitdriftlabs/capture-sdk/blob/main/docs/images/android_local_gradle_ndk.png)
 
-3. Run/debug the test app either on an emulated or physical device
+4. Run/debug the test app either on an emulated or physical device
 
     - If you receive a `cargo` error due to missing architectures, run:
         ```shell
