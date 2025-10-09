@@ -99,6 +99,8 @@ Setup the environment, open Android Studio.
 
 Given that recent AS versions may cause an issue with the PATH, you may get an error **_like _Failed to run cargo --version. You probably don't have 'cargo' executable in PATH_**
 
+Alternatively you can also set your path via `launchctl setenv PATH "your_path_details"` as it gets persisted via app restars 
+
 3. `Open...` and select folder `/capture-sdk/platform/jvm`. This should automatically kick off the Gradle sync process.
 
     - If you get an `NDK not installed` error:
