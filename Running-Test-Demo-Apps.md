@@ -29,7 +29,7 @@ In Android there are 2 test apps
 - **Debug the app.** Using logcat you can do some basic verification and troubleshooting using the `debug` apk
   - Obtain the `<appId>` by running `adb shell dumpsys package io.bitdrift.gradletestapp | grep appId`
   - Stream the app logs by using the app Id obtained above running `adb logcat --uid=<appId>`
-  - Additionally we support changing the verbosity level of the rust logger e.g. for `debug` run `adb shell setprop debug.bitdrift.internal_log_level debug` (needs and app restart to be applied)
+  - Additionally we support changing the filter of the rust logger e.g. for `trace` in bd crates only run `adb shell setprop debug.bitdrift.internal_rust_log info,bd=trace` (needs and app restart to be applied)
 ## HelloWorldApp
 >Coming Soon...
 # iOS
