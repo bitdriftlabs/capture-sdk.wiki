@@ -18,7 +18,7 @@ ___NOTE: If you have build issues on the gradle test app after update, make sure
 
 ## Release process
 
-1. Add a new version entry in https://github.com/bitdriftlabs/capture-sdk/blob/main/CHANGELOG.md. Make sure it's added as a H2 header under the `## [Unreleased]` section following our [version formatting](#version-formatting) e.g. `## [0.1.2]`
+1. Open a PR to add a new version entry in https://github.com/bitdriftlabs/capture-sdk/blob/main/CHANGELOG.md. Make sure it's added as a H2 header under the `## [Unreleased]` section following our [version formatting](#version-formatting) e.g. `## [0.1.2]`. For ref, see the [original PR](https://github.com/bitdriftlabs/capture-sdk/pull/723) that will trigger the release action
 2. After merging `CHANGELOG.md` to `main`, the `Auto Release on Changelog Update` workflow action will be automatically triggered and perform a release if it detects a new version entry has been added to the list: https://github.com/bitdriftlabs/capture-sdk/actions/workflows/changelog_release.yaml
 3. The entire process should create both a release in github: https://github.com/bitdriftlabs/capture-sdk/releases. For Android the job above also publicly publishes the sdk artifacts in Maven Central: https://central.sonatype.com/namespace/io.bitdrift
 4. [Optional - Android Only] Now that android artifacts are ready, make sure to validate again with latest version on the [Gradle Integration example app](https://github.com/bitdriftlabs/capture-sdk/blob/f371d8a78fdde548a09f376f9809112b334cce0e/gradle/app/build.gradle#L63) 
