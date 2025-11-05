@@ -127,10 +127,10 @@ The recommended way of building and running the test app using bazel is via the 
 #### Useful Bazel Commands
 
 Build the standalone capture AAR library (for arm 64):
-`./bazelw build --config=android --android_platforms=@rules_android//:arm64-v8a :capture_aar`
+`./bazelw build --config=android --android_platforms=@rules_android//:arm64-v8a :capture_aar --config abort-panic`
 
 Build the HelloWorld test app (for arm 64):
-`./bazelw build --config=android --android_platforms=@rules_android//:arm64-v8a :android_app`
+`./bazelw build --config=android --android_platforms=@rules_android//:arm64-v8a :android_app --config abort-panic`
 
 You can then iinstall the generated apk into a connected device or emulator with:
 `adb install ./bazel-bin/examples/android/android_app.apk`
