@@ -29,3 +29,6 @@ allprojects {
 ```
 
 4. Now on your app `build.gradle` use the generated version (e.g. `implementation 'io.bitdrift:capture:-LOCAL-SNAPSHOT'`)
+
+## Gradle Plugin
+Steps to follow for locally testing our gradle-plugin are very similar. See this guide for reference: https://simonscholz.dev/tutorials/gradle-plugins-from-maven-local
