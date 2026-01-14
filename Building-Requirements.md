@@ -46,7 +46,7 @@ For more details on how to setup and run the example apps using Android Studio r
 To run all tests:
 
 ```bash
-./bazelw test //... --build_tests_only
+./bazelw test //... --build_tests_only --config ios
 ```
 
 ### Benchmarking

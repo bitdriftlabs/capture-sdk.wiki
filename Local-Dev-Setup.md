@@ -52,16 +52,17 @@ To create Xcode project iOS Capture SDK:
 xed . // opens generated project
 ```
 
-To build run the iOS example app:
+To build and run the iOS example app:
 
 ```bash
-# optionally pass --ios_multi_cpus=x86_64 
+# Direct build (fastest for development)
+make run-ios-app-direct
 
-# build
-./bazelw build --config ios-hello-world :ios_app
+# Build via static XCFramework
+make run-ios-app-xcframework
 
-# run
-./bazelw run --config ios-hello-world :ios_app
+# Build via dynamic XCFramework
+make run-ios-app-dynamic
 ```
 
 ## Android
