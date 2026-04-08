@@ -65,6 +65,16 @@ make run-ios-app-xcframework
 make run-ios-app-dynamic
 ```
 
+#### Installing example app in real device
+1. Make sure your bitdrift account has been added to Contrast Labs Inc Team (`33XQXT255C`) in https://developer.apple.com (contact Miguel, Martin, or Pete for access).
+2. Make sure you can access https://developer.apple.com/account/resources/identifiers/list and that you see an entry called "Wildcard"
+3. Go to Xcode and open the `Signing and Capabilities` menu in the Capture project options. Enable `Automatically manage signing` and select `Contrast Labs Inc` from the `Team` dropdown (you might need to add your bitdrift account first). Take note of the `Provisioning Profile` name shown in the (i) tooltip.
+<img src="https://github.com/user-attachments/assets/7982c21e-04c7-448a-9ba2-e209a2ad2df6" />
+4. Make sure that the Provisioning Profile name matches locally what you have as `PROFILE_NAME` in your [`bazel/ios/BUILD`](https://github.com/bitdriftlabs/capture-sdk/blob/0338982a96f7b01897f7a32abc9d232e94866e22/bazel/ios/BUILD#L22) file (you can also change the value to `managed_by_xcode = True` to make it match your XCode settings). 
+5. You should be able to now Build and Run the app in your phone (make sure the right app and device are selected, e.g. `iOS Hello World App > MyIphone`).
+
+If you have issues or want to reset state you can try deleting your provisioning profile from `~/Library/Developer/Xcode/UserData/Provisioning\ Profiles` and re-enabling the `Automatically manage signing` checkbox. You can also try deleting any build data from `~/Library/Developer/Xcode/DerivedData/Capture-*`
+
 ## Android
 
 Local dev setup has only been tested on MacOS running ARM-compatible models.
