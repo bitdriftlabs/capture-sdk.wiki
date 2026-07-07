@@ -6,14 +6,14 @@ See the [dependencies section of our main runbook](https://github.com/bitdriftla
 
 #### Xcode
 
-Xcode 16.2 is used to compile Capture SDK on macOS. Download it from https://developer.apple.com/download/.
+Xcode 26.0.1 is used to compile Capture SDK on macOS. Download it from https://developer.apple.com/download/.
 
 *If you install Xcode directly from the App store you will likely not get
 the specific version above. Either install it manually or override the
 version in your .bazelrc like this:*
 
 ```
-build --xcode_version=16.2
+build --xcode_version=26.0.1
 ```
 
 Bazel can also get confused about the status of Xcode installation so if you run into issues with stale version confusion do:
