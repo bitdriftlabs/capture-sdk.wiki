@@ -101,19 +101,13 @@ To install without Homebrew you can follow these instructions: [https://docs.azu
 
 Setup the environment, open Android Studio.
 
-1. Install `cargo-ndk` which is used to build the Rust shared library.
-
-  ```
-  cargo install cargo-ndk --version 3.4.0
-  ```
-
-2. Open Android Studio from terminal (e.g. open -a "Android Studio")
+1. Open Android Studio from terminal (e.g. open -a "Android Studio")
 
 Given that recent AS versions may cause an issue with the PATH, you may get an error **_like _Failed to run cargo --version. You probably don't have 'cargo' executable in PATH_**.
 
 Alternatively you can also set your path via `launchctl setenv PATH "your_path_details"` as it persistent from restarts.
 
-3. `Open...` and select folder `/capture-sdk/platform/jvm`. This should automatically kick off the Gradle sync process.
+2. `Open...` and select folder `/capture-sdk/platform/jvm`. This should automatically kick off the Gradle sync process.
 
     - If you get an `NDK not installed` error:
 
@@ -123,14 +117,7 @@ Alternatively you can also set your path via `launchctl setenv PATH "your_path_d
 
         ![](https://github.com/bitdriftlabs/capture-sdk/blob/main/docs/images/android_local_gradle_ndk.png)
 
-4. Run/debug the test app either on an emulated or physical device
-
-    - If you receive a `cargo` error due to missing architectures, run:
-        ```shell
-            rustup update
-            rustup target add aarch64-linux-android
-            rustup target add x86_64-linux-android
-        ```
+3. Run/debug the test app either on an emulated or physical device
 
 #### Bazel
 
