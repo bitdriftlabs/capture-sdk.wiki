@@ -127,7 +127,7 @@ Alternatively you can also set your path via `launchctl setenv PATH "your_path_d
 
     - If sync fails with `Failed to find Build Tools revision 37.0.0`, install it as above (or click "Install Build Tools 37.0.0 and sync project").
 
-4. Run/debug the test app either on an emulated or physical device. To exercise Android 17 behavior (the test app targets API 37), use an Android 17 (API 37) emulator.
+4. Run/debug the test app either on an emulated or physical device. To exercise Android 17 behavior (the test app targets API 37).
 
 #### Bazel
 
