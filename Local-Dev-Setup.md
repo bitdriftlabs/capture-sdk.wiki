@@ -126,8 +126,6 @@ Alternatively you can also set your path via `launchctl setenv PATH "your_path_d
         ```
 
     - If sync fails with `Failed to find Build Tools revision 37.0.0`, install it as above (or click "Install Build Tools 37.0.0 and sync project").
-    - The warning `We recommend using a newer Android Gradle plugin to use compile SDK version 37.0` is expected with the current AGP and can be ignored.
-    - `sdkmanager` warning `This version only understands SDK XML versions up to 3...` means your command-line tools are older than Android Studio; update **Android SDK Command-line Tools** in SDK Tools to silence it.
 
 4. Run/debug the test app either on an emulated or physical device. To exercise Android 17 behavior (the test app targets API 37), use an Android 17 (API 37) emulator.
 
