@@ -115,7 +115,21 @@ Alternatively you can also set your path via `launchctl setenv PATH "your_path_d
 
         ![](https://github.com/bitdriftlabs/capture-sdk/blob/main/docs/images/android_local_gradle_ndk.png)
 
-3. Run/debug the test app either on an emulated or physical device
+3. Install the Android SDK packages the project compiles against (these must match `tools/android_toolchain_versions.sh`):
+
+    - Tools > SDK Manager > Android SDK > **SDK Platforms**: check "Show Package Details" and install **Android SDK Platform 37.0** (Android 17).
+    - Tools > SDK Manager > Android SDK > **SDK Tools**: check "Show Package Details" and install **Android SDK Build-Tools 37.0.0**.
+    - Or from the command line:
+
+        ```bash
+        ~/Library/Android/sdk/cmdline-tools/latest/bin/sdkmanager "platforms;android-37.0" "build-tools;37.0.0"
+        ```
+
+    - If sync fails with `Failed to find Build Tools revision 37.0.0`, install it as above (or click "Install Build Tools 37.0.0 and sync project").
+    - The warning `We recommend using a newer Android Gradle plugin to use compile SDK version 37.0` is expected with the current AGP and can be ignored.
+    - `sdkmanager` warning `This version only understands SDK XML versions up to 3...` means your command-line tools are older than Android Studio; update **Android SDK Command-line Tools** in SDK Tools to silence it.
+
+4. Run/debug the test app either on an emulated or physical device. To exercise Android 17 behavior (the test app targets API 37), use an Android 17 (API 37) emulator.
 
 #### Bazel
 
